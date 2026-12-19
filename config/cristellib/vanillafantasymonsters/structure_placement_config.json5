@@ -1,0 +1,22 @@
+{
+	"alamosaurus_nests": {
+		"salt": 918273645,
+		"separation": 31,
+		"spacing": 63
+	},
+	"granitodon_nests": {
+		"salt": 527193846,
+		"separation": 12,
+		"spacing": 32
+	},
+	"gryphon_nests": {
+		"salt": 731904265,
+		"separation": 8,
+		"spacing": 20
+	},
+	"wyvern_dens": {
+		"salt": 402117538,
+		"separation": 7,
+		"spacing": 15
+	}
+}

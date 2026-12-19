@@ -1,0 +1,13 @@
+name = "Dynamic Surroundings"
+filename = "dynamicsurroundings-fabric-26.3-5.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/H7fshfpD/versions/GopDCi6K/dynamicsurroundings-fabric-26.3-5.1.0.jar"
+hash-format = "sha512"
+hash = "22f35979414ea1e23e3f771a4f11ccab913e8b64f9a49f5510e282ec737470290c108bb34395a611fd847bba257ebbdcf2d00fc8ff98d905114180725532c378"
+
+[update]
+[update.modrinth]
+mod-id = "H7fshfpD"
+version = "GopDCi6K"

@@ -1,0 +1,13 @@
+name = "Immersive UI"
+filename = "immersiveui-fabric-26.3-0.3.7+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9wv7LuMc/versions/DSzQfCJh/immersiveui-fabric-26.3-0.3.7%2B26.3.jar"
+hash-format = "sha512"
+hash = "65af28f912c1d4c0f0d67c739bfe9397872d0bafc8081d797443102d769823bcfa0328ddd68b5b52bc82e69405db7106d599d339774a6b30fc9cdb4362304f38"
+
+[update]
+[update.modrinth]
+mod-id = "9wv7LuMc"
+version = "DSzQfCJh"

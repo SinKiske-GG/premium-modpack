@@ -1,0 +1,72 @@
+{
+	"abyssal_monument": {
+		"salt": 1759642187,
+		"separation": 20,
+		"spacing": 64
+	},
+	"broken_citadel": {
+		"salt": 10387313,
+		"separation": 11,
+		"spacing": 20
+	},
+	"forgotten_desert_temple": {
+		"salt": 1457290763,
+		"separation": 16,
+		"spacing": 48
+	},
+	"gale_sanctum": {
+		"salt": 1201536877,
+		"separation": 20,
+		"spacing": 62
+	},
+	"lone_fortress": {
+		"salt": 1384920631,
+		"separation": 20,
+		"spacing": 62
+	},
+	"mushroom_island_minidungeon": {
+		"salt": 1066283969,
+		"separation": 12,
+		"spacing": 40
+	},
+	"nether_fortress_minidungeon": {
+		"salt": 1264850119,
+		"separation": 6,
+		"spacing": 22
+	},
+	"obsidian_pinnacle": {
+		"salt": 1811640913,
+		"separation": 28,
+		"spacing": 80
+	},
+	"ocean_monument_minidungeon": {
+		"salt": 1881207463,
+		"separation": 10,
+		"spacing": 30
+	},
+	"overgrown_temple": {
+		"salt": 1623718511,
+		"separation": 18,
+		"spacing": 56
+	},
+	"overworld_cave_minidungeon": {
+		"salt": 1530921847,
+		"separation": 8,
+		"spacing": 26
+	},
+	"redstone_mines": {
+		"salt": 1975308401,
+		"separation": 16,
+		"spacing": 50
+	},
+	"soggy_swamp_hut": {
+		"salt": 1318726339,
+		"separation": 12,
+		"spacing": 36
+	},
+	"treetop_sanctum": {
+		"salt": 1692741457,
+		"separation": 18,
+		"spacing": 52
+	}
+}

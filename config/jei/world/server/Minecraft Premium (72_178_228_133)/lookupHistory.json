@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"sandworm_mod:thumper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:chitin_claw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_armor:silver_knight_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"betterend:terminite_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_weapons:weapon_dead_gladiator_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_weapons:weapon_infected_sharp_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_weapons:weapon_old_broadsword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fantasy_weapons:weapon_silver_knight_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

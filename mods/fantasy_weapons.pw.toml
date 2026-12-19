@@ -1,0 +1,13 @@
+name = "Fantasy Weapons (Medieval Series)"
+filename = "fantasy-weapons-1.0-26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rsBLWxD0/versions/2CF9PhPx/fantasy-weapons-1.0-26.3-fabric.jar"
+hash-format = "sha512"
+hash = "cb4b53d9f8deccd7702060d2d9e53b72f72ed017ce5ea0e66722bca9044f07b37b8aa6d767d367674af268cd9e71ea61476668e71a6d085a176eea4a68f62d3d"
+
+[update]
+[update.modrinth]
+mod-id = "rsBLWxD0"
+version = "2CF9PhPx"

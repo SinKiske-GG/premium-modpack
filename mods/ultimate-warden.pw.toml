@@ -1,0 +1,13 @@
+name = "Ultimate Warden"
+filename = "UltimateWarden-0.3.pre-b1-mod.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kb91Aux3/versions/HKTPyC3s/UltimateWarden-0.3.pre-b1-mod.jar"
+hash-format = "sha512"
+hash = "08fa0f81e76c963fc7762a66a40a75b33d9ccb72535ecfaba1ee97aef3147e61c4d701c724f1aa4b71646fc4a566fef4adc9ddd1c0f0a8a7660bd4666e79cc1c"
+
+[update]
+[update.modrinth]
+mod-id = "Kb91Aux3"
+version = "HKTPyC3s"

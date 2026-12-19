@@ -1,0 +1,13 @@
+name = "Perception"
+filename = "Perception-FABRIC-0.1.6.1+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/P8STLvzB/versions/VlbpnX5m/Perception-FABRIC-0.1.6.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "356a4cae021cf4f5e27b35f4f8b9c5ac61d45ffb372ec708f9b58fa4b455bccaa9fbb40eb619f448aa3366c40fa4d1aee13e50917e4805a3aa6dfc91924d8709"
+
+[update]
+[update.modrinth]
+mod-id = "P8STLvzB"
+version = "VlbpnX5m"

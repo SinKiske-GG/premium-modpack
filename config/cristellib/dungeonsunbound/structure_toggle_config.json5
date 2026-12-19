@@ -1,0 +1,44 @@
+{
+	"abyssal_monument": {
+		"abyssal_monument": true
+	},
+	"broken_citadel": {
+		"broken_citadel": true
+	},
+	"forgotten_desert_temple": {
+		"forgotten_desert_temple": true
+	},
+	"gale_sanctum": {
+		"gale_sanctum": true
+	},
+	"lone_fortress": {
+		"lone_fortress": true
+	},
+	"mushroom_island_minidungeon": {
+		"mushroom_island_minidungeon": true
+	},
+	"nether_fortress_minidungeon": {
+		"nether_fortress_minidungeon": true
+	},
+	"obsidian_pinnacle": {
+		"obsidian_pinnacle": true
+	},
+	"ocean_monument_minidungeon": {
+		"ocean_monument_minidungeon": true
+	},
+	"overgrown_temple": {
+		"overgrown_temple": true
+	},
+	"overworld_cave_minidungeon": {
+		"overworld_cave_minidungeon": true
+	},
+	"redstone_mines": {
+		"redstone_mines": true
+	},
+	"soggy_swamp_hut": {
+		"soggy_swamp_hut": true
+	},
+	"treetop_sanctum": {
+		"treetop_sanctum": true
+	}
+}

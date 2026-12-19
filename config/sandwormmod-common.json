@@ -1,0 +1,20 @@
+{
+  "Desert Behemoths: Sandworms! Config": {
+    "_comment Max Wormsign": "Value at which sandworm will spawn. Higher values mean the worm will take longer to spawn. Default 4000. Range: 1000 ~ 100000",
+    "Max Wormsign": 4000,
+    "_comment Health": "Number of explosions the worm\u0027s head can handle before dropping a tooth and running away. Default 3 Range: 1 ~ 100",
+    "Health": 3,
+    "_comment Respawn Duration": "Seconds after leaving a worm\u0027s range until another one can spawn. Default 120. Range: 10 ~ 216000",
+    "Respawn Duration": 120,
+    "_comment Despawn Duration": "Time til despawn in seconds when not targeting a survival player. Default 3 minutes. Range: 30 ~ 216000",
+    "Despawn Duration": 180,
+    "_comment Damage Multiplier": "Value the damage dealt by the worm is scaled by. Default 1.0. Range: 0.01 ~ 100.0",
+    "Damage Multiplier": 1.0,
+    "_comment Head Multiplier": "Multiplier for damage dealt by the head of the worm compared to a body segment. Default 2.0 (head deals double damage). Range: 0.01 ~ 100.0",
+    "Head Multiplier": 2.0,
+    "_comment Default Spawning": "By default, the sandworm can spawn in any biome golden rabbits spawn in. This option enables or disables that. To add biomes, make a datapack that edits the sandworm_mod:can_spawn_sandworms biome tag (data/sandworm_mod/tags/worldgen/biome/can_spawn_sandworms.json).",
+    "Default Spawning": true,
+    "_comment Destroy Structures": "The worm smashes buildings and generated structures its head passes through (it also needs the mobGriefing game rule). Natural ground it burrows in is left alone outside generated structures: block tag sandworm_mod:worm_burrows_through. Blocks it never breaks: block tag sandworm_mod:worm_immune (and anything unbreakable).",
+    "Destroy Structures": true
+  }
+}

@@ -1,0 +1,13 @@
+name = "Tree Vein Miner"
+filename = "tree-vein-miner-4.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wEhW4ceB/versions/dZmWRxVs/tree-vein-miner-4.3.2.jar"
+hash-format = "sha512"
+hash = "052eca259e3a6ecb658391e1dcc8e312c54fa7abf10083b484f6f4e21b1ee1fbfef4785c366b61cba4485c184145404bab422ac2f0759a10858f8c33abc2a9c3"
+
+[update]
+[update.modrinth]
+mod-id = "wEhW4ceB"
+version = "dZmWRxVs"

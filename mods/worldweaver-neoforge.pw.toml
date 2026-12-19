@@ -1,0 +1,13 @@
+name = "WorldWeaver: New Dawn"
+filename = "worldweaver-26.3.4-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R8uGDQpB/versions/X1BobHOQ/worldweaver-26.3.4-fabric.jar"
+hash-format = "sha512"
+hash = "89d76a774476d742e85c4973550ce7c85ab1e5a2c551dd2fa975fd47e37b45ca081b0ad36f4b0de083f582d385027a2f042fe190215a0406ae439ae5491867a5"
+
+[update]
+[update.modrinth]
+mod-id = "R8uGDQpB"
+version = "X1BobHOQ"

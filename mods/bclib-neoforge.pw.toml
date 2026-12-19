@@ -1,0 +1,13 @@
+name = "BCLib: New Dawn"
+filename = "bclib-26.3.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7bdKEtKC/versions/9mfecBeM/bclib-26.3.3-fabric.jar"
+hash-format = "sha512"
+hash = "c8d9b10dd1878421e9ff17472887164a49d76086fc3402f4a6014d1c402d376d6a8a659162c79583e5f8e9b01fb6d41c17a2c09de185f353555fe82a764e2bf1"
+
+[update]
+[update.modrinth]
+mod-id = "7bdKEtKC"
+version = "9mfecBeM"

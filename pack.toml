@@ -1,0 +1,13 @@
+name = "Minecraft Premium"
+author = "SinKiske-GG"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8235ec3dda9bc869e03544e92aa8d778332957b76030e48524a326b1c5682a65"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

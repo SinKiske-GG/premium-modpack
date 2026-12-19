@@ -1,0 +1,13 @@
+name = "Fire Arrows Ignite Fire"
+filename = "firearrows-fabric-26.3-13.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NoajjpZQ/versions/3ox78EPh/firearrows-fabric-26.3-13.5.jar"
+hash-format = "sha512"
+hash = "5d277406f5e3f457981f7450d2eb457199ab537bd41b3434ee568d3f7a69098b2243cd6987718d70d8ce70aaa1c933dd08b54b1769b2bd2007079e4dffb4c941"
+
+[update]
+[update.modrinth]
+mod-id = "NoajjpZQ"
+version = "3ox78EPh"

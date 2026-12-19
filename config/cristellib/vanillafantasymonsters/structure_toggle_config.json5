@@ -1,0 +1,14 @@
+{
+	"alamosaurus_nests": {
+		"alamosaurus_nest": true
+	},
+	"granitodon_nests": {
+		"granitodon_nest": true
+	},
+	"gryphon_nests": {
+		"gryphon_nest": true
+	},
+	"wyvern_dens": {
+		"wyvern_den": true
+	}
+}

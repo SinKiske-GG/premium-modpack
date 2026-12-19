@@ -1,0 +1,13 @@
+name = "Craftable Name Tag"
+filename = "CraftableNameTag-26.3-0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mi57UBwo/versions/kZ7cwOLR/CraftableNameTag-26.3-0.1.jar"
+hash-format = "sha512"
+hash = "181264fab3f628d7e5a3fb3c3c3dfcebd9547492a4f079c4026b35f218535b154fce80a847246eaf5c894545b9b046ec22f4287878effef96984b91f24ae1d31"
+
+[update]
+[update.modrinth]
+mod-id = "mi57UBwo"
+version = "kZ7cwOLR"

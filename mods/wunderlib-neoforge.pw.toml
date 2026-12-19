@@ -1,0 +1,13 @@
+name = "WunderLib: New Dawn"
+filename = "wunderlib-26.3.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HZmhgdJk/versions/2PGLqTEO/wunderlib-26.3.1-fabric.jar"
+hash-format = "sha512"
+hash = "199f6feb45013efe575995c55c95528551abe3fe186aa84131deac0d1d6b833ee37caefa91cae3d59780760fd368a71da96443fc8a62a74f78dc76aaa9f0222f"
+
+[update]
+[update.modrinth]
+mod-id = "HZmhgdJk"
+version = "2PGLqTEO"

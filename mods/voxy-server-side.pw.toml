@@ -1,0 +1,13 @@
+name = "Voxy Server Side"
+filename = "voxy-server-side-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/84zcagOb/versions/NpFgQ6l9/voxy-server-side-fabric.jar"
+hash-format = "sha512"
+hash = "1f17ea40f5e864e0d4481cf017b0a018333a155b7a6d9296718a9379e2a966f7326c36c8e1bc7552ddc172679094b6f9d3464df8408b009809f25ca6653a023c"
+
+[update]
+[update.modrinth]
+mod-id = "84zcagOb"
+version = "NpFgQ6l9"

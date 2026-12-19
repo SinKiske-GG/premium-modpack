@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"efn:hf_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"efn:hf_ingot_b"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"efn:hf_blade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"efn:sword_of_pioneer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"efn:nf_claw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"epicfight:glove"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"efn:meen_spear"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
