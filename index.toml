@@ -994,7 +994,7 @@ hash = "e40192b795580401e7198a55d05dcb92b45fafc65a8cb44b1dfc96846c20a9df"
 
 [[files]]
 file = "mods/curios.jar"
-hash = "11c94023cd99d5b52110f902f352d11a0f6f3242d11daff9d50e7ab30e28435c"
+hash = "981d4602699c8022adc13de3e3e529f9b0003f18b274d3c16bb6942f8f1cee6a"
 
 [[files]]
 file = "mods/darksmelting-fabric-26.1-1.2.1.jar"
@@ -1063,8 +1063,8 @@ file = "mods/epic_fight_avalon-fabric-26.3.jar"
 hash = "623f1d776068ed9e34a2d554cd6cd8c1c02a96f7ca0e13848ae33532f931e648"
 
 [[files]]
-file = "mods/epicfight-fabric-26.3-2026-12-19-curiosfix.jar"
-hash = "69669a1ccdaad14e66ac853cb90e88148176019a9073e797fe7ac2bfc2d3d462"
+file = "mods/epicfight-fabric-26.3-2026-12-19-curiospose.jar"
+hash = "ac6db4fed0f3a0725ded9237a6918265a5c05b351cb25a5586d16d8b909caf07"
 
 [[files]]
 file = "mods/epicskills-20.2.9-fabric-26.3-2026-12-18-clickfix.jar"
