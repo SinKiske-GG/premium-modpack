@@ -1063,8 +1063,8 @@ file = "mods/epic_fight_avalon-fabric-26.3.jar"
 hash = "623f1d776068ed9e34a2d554cd6cd8c1c02a96f7ca0e13848ae33532f931e648"
 
 [[files]]
-file = "mods/epicfight-fabric-26.3-2026-12-19-findweapons.jar"
-hash = "c223eaa85eaca6ea9d6f419193a9c493110d29c03d5eea68f548f92d1c9fa22a"
+file = "mods/epicfight-fabric-26.3-2026-12-19-ironsarmor.jar"
+hash = "8e59e21233979221fb3b5ad7eee0c287c5a60edcf63220f8db1bfa95e15447dc"
 
 [[files]]
 file = "mods/epicskills-20.2.9-fabric-26.3-2026-12-18-clickfix.jar"
@@ -1176,6 +1176,14 @@ hash = "38ad8bf96047be7fc9e0df8900b27eae1dbd6236d42e67ec371e22e6b2b3dbf5"
 file = "mods/iris.pw.toml"
 hash = "3af2426b8d83a5fcda1ff6de2035d53bcff532653c196f2ea6d7647995e45131"
 metafile = true
+
+[[files]]
+file = "mods/irons_lib-2.5.0-fabric-26.3-2026-12-19-efcompat.jar"
+hash = "f103d5c3a223c7d71e691a9d3e7cf3f81d0f8d35c5fcac7e7449286eb30ef26a"
+
+[[files]]
+file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-19-efcompat.jar"
+hash = "3959bbdd9de092fe712e1648ed5261041fa59c73bbe054323c237381bc9f2acc"
 
 [[files]]
 file = "mods/it-takes-a-pillage-continuation.pw.toml"
