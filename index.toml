@@ -1063,8 +1063,8 @@ file = "mods/epic_fight_avalon-fabric-26.3.jar"
 hash = "623f1d776068ed9e34a2d554cd6cd8c1c02a96f7ca0e13848ae33532f931e648"
 
 [[files]]
-file = "mods/epicfight-fabric-26.3-2026-12-19-curiospose.jar"
-hash = "ac6db4fed0f3a0725ded9237a6918265a5c05b351cb25a5586d16d8b909caf07"
+file = "mods/epicfight-fabric-26.3-2026-12-19-findweapons.jar"
+hash = "c223eaa85eaca6ea9d6f419193a9c493110d29c03d5eea68f548f92d1c9fa22a"
 
 [[files]]
 file = "mods/epicskills-20.2.9-fabric-26.3-2026-12-18-clickfix.jar"
