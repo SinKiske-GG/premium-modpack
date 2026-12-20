@@ -1296,6 +1296,10 @@ hash = "5f500b882196aa8eae0d0dff4299b2fff908a8e61c7b6aab0d840a2824b3bc5f"
 metafile = true
 
 [[files]]
+file = "mods/premiumperf-1.0.0.jar"
+hash = "439b71938af1c997a9a986e395d737df0e440f16e373b333b4b3c4277f7bcf8e"
+
+[[files]]
 file = "mods/prickle.pw.toml"
 hash = "cd8652d9a631bebcc542e8b41bfcfeeffd7c86a4a9344e6feac1b00b87878c8b"
 metafile = true
