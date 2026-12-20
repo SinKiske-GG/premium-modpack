@@ -1302,6 +1302,10 @@ hash = "e115814ea3d33d2c4bd911941920e2f043d32e009ece38744050345f471fc4a1"
 metafile = true
 
 [[files]]
+file = "mods/piglinproliferation-1.2.8-fabric-26.3-2026-12-19.jar"
+hash = "e2a9f044adfdbede555d64543f2b2be7b96f96b0bfbeec451e963bf05da2fbbc"
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
 metafile = true
@@ -1403,6 +1407,10 @@ metafile = true
 file = "mods/terralith.pw.toml"
 hash = "11753ff4740122b98d7b0aae3eccda9a4ff289c23448c7abfd0c8dbc425b10c7"
 metafile = true
+
+[[files]]
+file = "mods/thalassophobia-1.8-fabric-26.3-2026-12-19.jar"
+hash = "a7908ac4fe9704374b63ecc207edc7b396052a6cee615125d3a8de973dbf7b67"
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
