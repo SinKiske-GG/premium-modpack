@@ -942,6 +942,10 @@ file = "mods/cataclysm-26.3.jar"
 hash = "28adc18f11bc164b2912e7d5a4a6de6af0b2181bf89041f6bf32114a628b9672"
 
 [[files]]
+file = "mods/catnip-1.0.52+mc26.3-port.jar"
+hash = "3e4499068b8604d9ca3f5406f5eb502bd2e7da026f6bbc023ebca4baa8ab9ff4"
+
+[[files]]
 file = "mods/cleancut-fabric-26.3-8.3.0-26.3.jar"
 hash = "8f52ac5c4e59cabae3ceafb871039d4d4fad379d3854e1e14939c1ce2485a553"
 
@@ -1032,6 +1036,10 @@ metafile = true
 file = "mods/easy-magic.pw.toml"
 hash = "6d427fa49da43d059550de552c922502cecf09cd8c1cb83e1cb22135670be1bf"
 metafile = true
+
+[[files]]
+file = "mods/efs_iss-1.0.3-fabric-26.3-2026-12-19.jar"
+hash = "d8a09cba70d31f4da58bc1e26bf2a0cf7e59a364c2562457c39f61a760b7b975"
 
 [[files]]
 file = "mods/emotecraft.pw.toml"
@@ -1182,8 +1190,16 @@ file = "mods/irons_lib-2.5.0-fabric-26.3-2026-12-19-efcompat.jar"
 hash = "f103d5c3a223c7d71e691a9d3e7cf3f81d0f8d35c5fcac7e7449286eb30ef26a"
 
 [[files]]
-file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-19-efcompat.jar"
-hash = "e1b2e062fcbe0dc79cf60da69373a2ed58a45f44a4ec9f816e441d19fa8cefae"
+file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-19-efcompat-trades.jar"
+hash = "e1790b699c36f5deb7716a15fda5992c6d533d6510e8bc091d9627eea8e993e5"
+
+[[files]]
+file = "mods/iss_ponder-1.0.3-fabric-26.3-2026-12-19.jar"
+hash = "90b0730530f6dff9fa5bd4abbdd339653913af02f237a8e5ad85245827c57230"
+
+[[files]]
+file = "mods/iss_scroll_description-1.0.0-fabric-26.3-2026-12-19.jar"
+hash = "6a846df7ec2b5cb435055f85bd9c130d0f8cdef5f61259a3994298428845fbf4"
 
 [[files]]
 file = "mods/it-takes-a-pillage-continuation.pw.toml"
@@ -1294,6 +1310,10 @@ metafile = true
 file = "mods/player-animation-library.pw.toml"
 hash = "5f500b882196aa8eae0d0dff4299b2fff908a8e61c7b6aab0d840a2824b3bc5f"
 metafile = true
+
+[[files]]
+file = "mods/ponder-1.0.52+mc26.3-port.jar"
+hash = "bfc0e49d783febc74b0adddcb7812bcace8f6ffcd5d01a8419982af79bbd1e92"
 
 [[files]]
 file = "mods/premiumperf-1.0.0.jar"
