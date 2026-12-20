@@ -1423,7 +1423,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillafantasymonsters-0.1.0.jar"
-hash = "1c267e2a3ac6a98e43d1b4588cc26bea46c53f8d295aae67ad215605c63f7366"
+hash = "280e65ffd7e7ae157fa1c627135ddce3a4fb5bfbf593d69eb577b57ec8a710f2"
 
 [[files]]
 file = "mods/villages-and-pillages.pw.toml"
