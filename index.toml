@@ -882,6 +882,10 @@ hash = "bb194ec7f1affde2fb2d6d052683e96babe72b693e4c3263dfd8245d3941b701"
 metafile = true
 
 [[files]]
+file = "mods/BrassAmberBattleTowers-2.3.12-fabric-26.3-2026-12-21-summons.jar"
+hash = "8d81bf0d7ff307e27fd5d2d899f66e8bc760623b9838d76042591af978489bcb"
+
+[[files]]
 file = "mods/DnT-pillager-outpost-overhaul-3.4.2 [Fabric].jar"
 hash = "364527c165634a803c85d810a54f65e1f012b2d2bdbec11f57a83c8beb2adb59"
 
@@ -967,6 +971,10 @@ metafile = true
 file = "mods/collective.pw.toml"
 hash = "c1dc85ba25b7ab3cb778e589b5336edb6202d75fcb4d82e93fbe2ccb5d472df8"
 metafile = true
+
+[[files]]
+file = "mods/combat_evolution-2.3.8.1-fabric-26.3-2026-12-21.jar"
+hash = "b93248cad584d6dead423a43ff9ebb649c167f7004034d2a0cfacf02404de568"
 
 [[files]]
 file = "mods/controlling.pw.toml"
@@ -1069,6 +1077,10 @@ metafile = true
 [[files]]
 file = "mods/epic_fight_avalon-fabric-26.3.jar"
 hash = "623f1d776068ed9e34a2d554cd6cd8c1c02a96f7ca0e13848ae33532f931e648"
+
+[[files]]
+file = "mods/epicfight-extra-1.2-fabric-26.3.jar"
+hash = "588b91e677a13d9bd417c8a7267f9a6e533cb4ba1c4a3448785de01a9ddb1338"
 
 [[files]]
 file = "mods/epicfight-fabric-26.3-2026-12-20-prefs.jar"
@@ -1175,6 +1187,10 @@ metafile = true
 file = "mods/incendium.pw.toml"
 hash = "850fa18bc81af564685babb5caa91c777e3d72fec70762d9616ec31cb6fa7070"
 metafile = true
+
+[[files]]
+file = "mods/indestructible-20.13.0-fabric-26.3-2026-12-21.jar"
+hash = "8cbf513bffd04bc4ec97b6e9b0e3c7b659b6b64922f7bdd060b50b9f4908105a"
 
 [[files]]
 file = "mods/invincible-fabric-26.3-2026-12-14-fix.jar"
@@ -1397,6 +1413,14 @@ hash = "32f9910f3f80477b6097decc90d8fa0edefe9f6eaa7224e16c55fb548e3939e9"
 [[files]]
 file = "mods/sword_soaring-20.14.2.8-fabric-26.3-2026-12-14-fix.jar"
 hash = "aa1aadf618127cf35eeb6ea7fe160e1a73513f7744af8bd9e617fecc37a34fd5"
+
+[[files]]
+file = "mods/tcr_bosses-1.2.0-fabric-26.3-2026-12-21.jar"
+hash = "541f3b62455712703575444134e10d1a6577a5a20daa977029a9fa1ac9004bc0"
+
+[[files]]
+file = "mods/tcrmeshes-1.0.0-fabric-26.3-2026-12-21.jar"
+hash = "d74d0039487a48b1b960bb0d171e3d1a3e2ac21ab3b12f575aff743f96c5e9e8"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
