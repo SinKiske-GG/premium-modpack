@@ -1403,8 +1403,8 @@ hash = "54d699d9ba85bb08b9fd3696a11c7449ea1175a118805855143e1c88fa54aa6b"
 metafile = true
 
 [[files]]
-file = "mods/sophisticatedbackpacks-3.26.29+fabric.26.3-2026-12-19.jar"
-hash = "1b31914f7c43c1404159f522270385120437ec59482f71b832c4537951dafa8c"
+file = "mods/sophisticatedbackpacks-3.26.29+fabric.26.3-2026-12-21.jar"
+hash = "1c0166f132e8fe6d319dcff94a0c233b7df203df69946e914eab541c7ad2fb4f"
 
 [[files]]
 file = "mods/sophisticatedcore-1.5.52+fabric.26.3-2026-12-19.jar"
