@@ -898,6 +898,18 @@ file = "mods/TerraBlender-fabric-26.3-26.3.0.0.9.jar"
 hash = "ea823a6b61c4c0b4e5daaaeb1c207d3b1d07d34f5fc3837ca3d75566a5723331"
 
 [[files]]
+file = "mods/accessories-1.1.0-beta.53-fabric-26.3-2026-12-25-aether2.jar"
+hash = "2c0f84bdca32c7a25721f7e61c3dd46233e5220c76799b4a09c94d3c900002bb"
+
+[[files]]
+file = "mods/aether-1.5.11-fabric-26.3-2026-12-25-aether2.jar"
+hash = "84be43e2d23f5511254d4311bf10c12d01f451b3bca2ac915c12ec7fca554118"
+
+[[files]]
+file = "mods/aether_villages-1.0.8-fabric-26.3-2026-12-25-aether2.jar"
+hash = "d09432e12bce6ebd98eb28fe6319a4fc660eaee2b47c7d070e3d1e91c112fd86"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
 metafile = true
@@ -1001,6 +1013,10 @@ hash = "3e1b5ba96b47c57dc2680da0fb42f86bc19b829e9337c1b3e9006902aca0f4c5"
 metafile = true
 
 [[files]]
+file = "mods/cumulus_menus-2.0.8-fabric-26.3-2026-12-25-aether2.jar"
+hash = "f8cb37ed023a4e44500687cb824f1bcd4393fe40716f982bdc3ec9acd6bace4c"
+
+[[files]]
 file = "mods/cupboard-fabric-26.3-4.2.jar"
 hash = "e40192b795580401e7198a55d05dcb92b45fafc65a8cb44b1dfc96846c20a9df"
 
@@ -1011,6 +1027,10 @@ hash = "d68608d77654917bd1143e10f7ad2a79c89785cd838dd794a0eb49a08c929853"
 [[files]]
 file = "mods/darksmelting-fabric-26.1-1.2.1.jar"
 hash = "af28b83d344b0658cf8e804633b917c868b153b9c369635cc6d0876ecd39e391"
+
+[[files]]
+file = "mods/deep_aether-1.1.5.1-fabric-26.3-2026-12-25-aether3.jar"
+hash = "248127bed01e93961e27c79470653f538877be3c94151dffc3665b3e897fa92a"
 
 [[files]]
 file = "mods/deimos.pw.toml"
@@ -1097,7 +1117,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
 metafile = true
 
 [[files]]
@@ -1211,8 +1231,8 @@ file = "mods/irons_lib-2.5.0-fabric-26.3-2026-12-19-efcompat.jar"
 hash = "f103d5c3a223c7d71e691a9d3e7cf3f81d0f8d35c5fcac7e7449286eb30ef26a"
 
 [[files]]
-file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-19-efcompat-trades.jar"
-hash = "e1790b699c36f5deb7716a15fda5992c6d533d6510e8bc091d9627eea8e993e5"
+file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-26-ui2.jar"
+hash = "67b274d15504ba07a0a62cb47a84149916480617fe4e3035b852a1fc4361871f"
 
 [[files]]
 file = "mods/iss_ponder-1.0.3-fabric-26.3-2026-12-19.jar"
@@ -1270,6 +1290,10 @@ file = "mods/lootintegrations_lootintegrations_bygonepillage-1.4.jar"
 hash = "5d7cc437ec7bc49c2531fb0677f08daa6cff65f803013d52911e55bb80b2ecf7"
 
 [[files]]
+file = "mods/lost_aether_content-1.2.3-fabric-26.3-2026-12-25-aether2.jar"
+hash = "f4962d70e7433e54bfba2731e9667a7a700e223089f8ae0cf534202e6cf009e7"
+
+[[files]]
 file = "mods/melody.pw.toml"
 hash = "08097fb6d8b37365dc4257e8b39cd4822fb7849d3b882e497356a30c38336c82"
 metafile = true
@@ -1304,9 +1328,17 @@ file = "mods/nightfall-efn-3.4.0-fabric-26.3.jar"
 hash = "8ca56ffdb738f5ff758b7e2865bdde27572d737296fc1deed81d0088606a8434"
 
 [[files]]
+file = "mods/nitrogen_internals-1.1.21-fabric-26.3-2026-12-25-aether2.jar"
+hash = "0b5b8d1a594886dd4ecb24bddfc6a5f6cd940618d5027c695efc94e74300a2ee"
+
+[[files]]
 file = "mods/ore-vein-miner.pw.toml"
 hash = "d6070b4c832648f4112a44741588d6f92ee708d88ad8cf4cf1a6f5307155984a"
 metafile = true
+
+[[files]]
+file = "mods/owo-0.12.15.4-fabric-26.3-2026-12-25-aether2.jar"
+hash = "efeef83612edcae06599754564a24226a93701fa2e06dd96e2db443127066f71"
 
 [[files]]
 file = "mods/p1nero_ec-20.14.0.9-fabric-26.3-2026-12-18.jar"
