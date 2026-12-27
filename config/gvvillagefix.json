@@ -62,6 +62,22 @@
     "nova_structures:village/dappled/dappled_village_center3",
     "terralith:village/desert/houses/castle",
     "terralith:village/fortified/start_castle",
+    "revampedvillages:desert/center/fountain",
+    "revampedvillages:desert/center/market",
+    "revampedvillages:desert/center/well",
+    "revampedvillages:plains/center/big_market",
+    "revampedvillages:plains/center/fountain",
+    "revampedvillages:plains/center/medium_market",
+    "revampedvillages:plains/center/small_market",
+    "revampedvillages:plains/center/well",
+    "revampedvillages:savanna/center/skull",
+    "revampedvillages:savanna/center/tree",
+    "revampedvillages:snowy/center/shrine",
+    "revampedvillages:snowy/center/spikes",
+    "revampedvillages:snowy/center/tree",
+    "revampedvillages:taiga/center/bonfire",
+    "revampedvillages:taiga/center/luki",
+    "revampedvillages:taiga/center/market",
     "villagesandpillages:village_witch/center/center_01"
   ]
 }
