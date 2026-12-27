@@ -1457,6 +1457,10 @@ file = "mods/sophisticatedcore-1.5.52+fabric.26.3-2026-12-19.jar"
 hash = "32f9910f3f80477b6097decc90d8fa0edefe9f6eaa7224e16c55fb548e3939e9"
 
 [[files]]
+file = "mods/super_golem-20.12.2-fabric-26.3-2026-12-25-trio.jar"
+hash = "f35be329935f69a33c24eca3e09905bd4ebc7ade92693a8fb6ab2a90823da7a3"
+
+[[files]]
 file = "mods/sword_soaring-20.14.2.8-fabric-26.3-2026-12-14-fix.jar"
 hash = "aa1aadf618127cf35eeb6ea7fe160e1a73513f7744af8bd9e617fecc37a34fd5"
 
