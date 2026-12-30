@@ -902,6 +902,10 @@ file = "mods/accessories-1.1.0-beta.53-fabric-26.3-2026-12-25-aether2.jar"
 hash = "2c0f84bdca32c7a25721f7e61c3dd46233e5220c76799b4a09c94d3c900002bb"
 
 [[files]]
+file = "mods/aeronautics-fabric-26.3.jar"
+hash = "57a609e60dc97382c1c3a73855148e04d276de0da6a13c3a40b4ae016d186b1c"
+
+[[files]]
 file = "mods/aether-1.5.11-fabric-26.3-2026-12-25-aether2.jar"
 hash = "84be43e2d23f5511254d4311bf10c12d01f451b3bca2ac915c12ec7fca554118"
 
@@ -959,7 +963,7 @@ hash = "28adc18f11bc164b2912e7d5a4a6de6af0b2181bf89041f6bf32114a628b9672"
 
 [[files]]
 file = "mods/catnip-1.0.52+mc26.3-port.jar"
-hash = "3e4499068b8604d9ca3f5406f5eb502bd2e7da026f6bbc023ebca4baa8ab9ff4"
+hash = "a09ffaa5e186069ac88f337688ed0fbf9a697a8ffd6062403c0b4dc5816d30d7"
 
 [[files]]
 file = "mods/cleancut-fabric-26.3-8.3.0-26.3.jar"
@@ -1001,6 +1005,10 @@ hash = "88c41e07d761cd2043a5682d5b1d0b9d58f645cce233c97d26176915e56b2317"
 file = "mods/craftable-name-tag.pw.toml"
 hash = "d02f95e1529dac059af40f3e38a49b2711c89a27132c01a78ffed72bf63def6a"
 metafile = true
+
+[[files]]
+file = "mods/create-fabric-26.3.jar"
+hash = "37504c82d67119f158053c59fdfa942e6c039296ceb02f50d9fc9c5fdacd4574"
 
 [[files]]
 file = "mods/cristel-lib.pw.toml"
@@ -1156,6 +1164,10 @@ hash = "a58a87a6e60560e1a313bb19ef92c2498990cae3dc7b8ec1bd67b2d74cc654c8"
 metafile = true
 
 [[files]]
+file = "mods/flywheel-1.0.7+build.16.jar"
+hash = "84f08155ba24dd69b0a0f1ac980b19b6aa779dd233f7865dc6afef9e6d5f03b1"
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
@@ -1231,8 +1243,8 @@ file = "mods/irons_lib-2.5.0-fabric-26.3-2026-12-19-efcompat.jar"
 hash = "f103d5c3a223c7d71e691a9d3e7cf3f81d0f8d35c5fcac7e7449286eb30ef26a"
 
 [[files]]
-file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-26-ui2.jar"
-hash = "67b274d15504ba07a0a62cb47a84149916480617fe4e3035b852a1fc4361871f"
+file = "mods/irons_spellbooks-3.16.4-fabric-26.3-2026-12-30-iceshadow.jar"
+hash = "85f1b8234a801937ba7b8f9ecaa46fc566bf2dcd0afe44495992e25775810bd7"
 
 [[files]]
 file = "mods/iss_ponder-1.0.3-fabric-26.3-2026-12-19.jar"
@@ -1336,6 +1348,10 @@ file = "mods/nitrogen_internals-1.1.21-fabric-26.3-2026-12-25-aether2.jar"
 hash = "0b5b8d1a594886dd4ecb24bddfc6a5f6cd940618d5027c695efc94e74300a2ee"
 
 [[files]]
+file = "mods/offroad-fabric-26.3.jar"
+hash = "5c04ad849dcc6026a1cf1c6a6764edca18de5b7ca79769490b41ab6391728db6"
+
+[[files]]
 file = "mods/ore-vein-miner.pw.toml"
 hash = "d6070b4c832648f4112a44741588d6f92ee708d88ad8cf4cf1a6f5307155984a"
 metafile = true
@@ -1374,7 +1390,7 @@ metafile = true
 
 [[files]]
 file = "mods/ponder-1.0.52+mc26.3-port.jar"
-hash = "bfc0e49d783febc74b0adddcb7812bcace8f6ffcd5d01a8419982af79bbd1e92"
+hash = "ca631dccf5894cc12204e6d631295d660d549fa5da6d756e49ea6b6ed6a1fc72"
 
 [[files]]
 file = "mods/premiumperf-1.0.0.jar"
@@ -1401,9 +1417,25 @@ hash = "7ddded1570a6ed9ec5b9f0fa1dbce5e29896c4f00f9fa56efe09b7716bb6bf3d"
 metafile = true
 
 [[files]]
+file = "mods/registrate-fabric-26.3.jar"
+hash = "467a9fd92113ebe2f08fadaadb8f5e1f0351443a70f1ddbb04f3a6e99f9e3ef9"
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "e6ca37d8afd4ff9cdaa25aeac50578651da148ba9de3f37794bde6af82460ec0"
 metafile = true
+
+[[files]]
+file = "mods/sable-fabric-26.3.jar"
+hash = "d1ac5a5c4e3fb319518054d6faa1cd54f7debadaf8430f473d6bbabcacaf925c"
+
+[[files]]
+file = "mods/sable_rapier-fabric-26.3.jar"
+hash = "23e2b538e8a77e82c11ee3a60cbec7689e981849370a425a7ec78fc495a11e7e"
+
+[[files]]
+file = "mods/sablecompanion-fabric-26.3.jar"
+hash = "cec351f156c314f3fa7c81436afbd929802263cb769dbc1729d0abec8c91e092"
 
 [[files]]
 file = "mods/sandworm_mod-1.1.1-fabric-26.3-2026-12-19-despawn.jar"
@@ -1442,6 +1474,10 @@ metafile = true
 file = "mods/simple-voice-chat.pw.toml"
 hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
 metafile = true
+
+[[files]]
+file = "mods/simulated-fabric-26.3.jar"
+hash = "02790ebf2f976278d4505422062fa8b614e56cfe8ccfdc89b5d8755ef9161ada"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -1514,6 +1550,10 @@ metafile = true
 [[files]]
 file = "mods/vanillafantasymonsters-0.1.0.jar"
 hash = "2bd9a370ccbb828d96941399bea30c8e6924edb0aac468f25c2d7b46d42a3a2e"
+
+[[files]]
+file = "mods/veil-4.6.0+26.3.jar"
+hash = "b13add00998c3e12cf1fd639eacdb561c5c2d7cc8e022c17889875e62ec1c909"
 
 [[files]]
 file = "mods/villages-and-pillages.pw.toml"
