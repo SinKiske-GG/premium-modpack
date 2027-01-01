@@ -1393,8 +1393,8 @@ file = "mods/ponder-1.0.52+mc26.3-port.jar"
 hash = "ca631dccf5894cc12204e6d631295d660d549fa5da6d756e49ea6b6ed6a1fc72"
 
 [[files]]
-file = "mods/premiumperf-1.0.0.jar"
-hash = "439b71938af1c997a9a986e395d737df0e440f16e373b333b4b3c4277f7bcf8e"
+file = "mods/premiumperf-2.0.0.jar"
+hash = "6942c1a83f13ef37162aef83d208893b3ade281c701dcac04ee30a56827a2c0c"
 
 [[files]]
 file = "mods/prickle.pw.toml"
